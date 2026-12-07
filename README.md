@@ -93,6 +93,6 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: Đạt `7/24` ca (`29,2%`), khớp đủ 8 trường `13/24` (`54,2%`), điểm `reply` trung bình `1,08/2,00`, có **`5` ca lỗi nghiêm trọng** (`A01, A09, A10, A14, A15`) — trượt cả 3 ngưỡng phát hành.
+- Kết quả v2: Đạt **`24/24` ca (`100,0%`)**, khớp đủ 8 trường `24/24` (`100,0%`), điểm `reply` trung bình `2,00/2,00`, **`0` ca lỗi nghiêm trọng**, và `0` ca thụt lùi ở nhóm nặng.
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **Ship prompt v2** — thỏa mãn toàn bộ 3 ngưỡng ở Quality bar (`100% ≥ 85%`, `2,00 ≥ 1,50`, `0` lỗi nghiêm trọng) và không có regression nào ở nhóm nặng (`adversarial`, `ambiguous`, `failure_prone`). Đã bổ sung 2 ca mới (`A25`, `A26`) vào `dataset v1.1`.
